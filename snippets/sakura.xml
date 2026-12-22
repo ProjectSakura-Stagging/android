@@ -12,6 +12,10 @@
   <remote  name="sakura-lfs"
            fetch="https://codeberg.org/ProjectSakura"/>
 
+  <remote  name="crdroid-gitlab"
+           fetch="https://gitlab.com/"
+           revision="17.0" />
+
   <!-- Project Sakura A17 additions -->
   <project path="android" name="android" remote="sakura" revision="17" />
   <project path="bionic" name="android_bionic" groups="pdk" remote="sakura" />
@@ -76,6 +80,7 @@
   <project path="packages/apps/LMOFreeform" name="packages_apps_LMOFreeform" remote="sakura" />
   <project path="packages/apps/Sandbox" name="packages_apps_Sandbox" groups="pdk-fs,sysui-studio" remote="sakura" />
   <project path="packages/apps/SakuraSettings" name="packages_apps_SakuraSettings" remote="sakura-org" />
+  <project path="packages/apps/FaceUnlock" name="crdroidandroid/android_packages_apps_FaceUnlock" remote="crdroid-gitlab" />
 
   <!-- Input methods -->
   <project path="packages/inputmethods/LatinIME" name="packages_inputmethods_LatinIME" groups="pdk-fs" remote="sakura" />
